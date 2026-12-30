@@ -1,0 +1,16 @@
+* text=auto
+*.sv text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.asm text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Preserve the original licence documents byte for byte, including line endings.
+LICENSE -text
+LICENSES/GPL-2.0-or-later.txt -text
+LICENSES/GPL-3.0-or-later.txt -text
+evidence/** -text
+
+# Keep reviewed source inventories stable on Windows clones.
+rtl/native.f text eol=lf
+.gitattributes text eol=lf

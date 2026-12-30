@@ -1,0 +1,190 @@
+{
+  "schema": "palimems-standalone-validation-v1",
+  "date": "2026-10-28",
+  "passed": true,
+  "source_sha256": {
+    "rtl/pc1512_ems_lotech.sv": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+    "sim/ems_lotech_test.cpp": "b820d82aa1bb9ce487a5fa4dcbfa45d5f5b2a4ccb3f60a7dbf7360a02a30ce56",
+    "tools/run_ems_lotech.py": "c0430aff786bbcfa9025dbf1fa95a5f048869cf54cd874312a9292098182c56c",
+    "tools/runtime.py": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9",
+    "tools/measure_ems_lotech.py": "7262ed5c079326bc180f84a4d4dbbeefcbdb027735f994b9bae4c208c8494a39"
+  },
+  "results": {
+    "unit": {
+      "source_sha256": {
+        "rtl/pc1512_ems_lotech.sv": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+        "sim/ems_lotech_test.cpp": "b820d82aa1bb9ce487a5fa4dcbfa45d5f5b2a4ccb3f60a7dbf7360a02a30ce56",
+        "tools/run_ems_lotech.py": "c0430aff786bbcfa9025dbf1fa95a5f048869cf54cd874312a9292098182c56c",
+        "tools/runtime.py": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9"
+      },
+      "negative": null,
+      "compiled_RTL_sha256": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+      "steps": [
+        {
+          "name": "verilate",
+          "exit_code": 0,
+          "log_sha256": "ed254806c305ae765b9506805b213e37d21ef0411dbc23914cd3f6929c8cb40c"
+        },
+        {
+          "name": "compile",
+          "exit_code": 0,
+          "log_sha256": "dcd3968f1082e3b5533863897b4100091679899768f454515d3fbb4df57d3183"
+        },
+        {
+          "name": "run",
+          "exit_code": 0,
+          "log_sha256": "1a350f217edd5a999aa48755862f3f059a3391c0918679c70a74b04343425363"
+        }
+      ],
+      "tools": {
+        "verilator": "verilator_bin.exe",
+        "make": "mingw32-make.exe"
+      },
+      "scope": "standalone component, no external-memory controller",
+      "passed": true,
+      "source_result_sha256": "b1ba8742a635135551c84baecd6b8dc9920b340f9d6ee2f7873d347eac912715"
+    },
+    "negative-alias": {
+      "source_sha256": {
+        "rtl/pc1512_ems_lotech.sv": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+        "sim/ems_lotech_test.cpp": "b820d82aa1bb9ce487a5fa4dcbfa45d5f5b2a4ccb3f60a7dbf7360a02a30ce56",
+        "tools/run_ems_lotech.py": "c0430aff786bbcfa9025dbf1fa95a5f048869cf54cd874312a9292098182c56c",
+        "tools/runtime.py": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9"
+      },
+      "negative": "alias-page",
+      "compiled_RTL_sha256": "ed9d4086322084cfc5d6c783e793ced2a4a7a0efbacd1b98f862981036925883",
+      "steps": [
+        {
+          "name": "verilate",
+          "exit_code": 0,
+          "log_sha256": "1dab1751d37e1d3e9a3c2e991fcf8d8a063999b36b6680d21d1209c46b599c1f"
+        },
+        {
+          "name": "compile",
+          "exit_code": 0,
+          "log_sha256": "647ff97fe0573e7d69ad7d3b67f655e34b54a4cce9250c7628a0cc693c7bce9e"
+        },
+        {
+          "name": "run",
+          "exit_code": 2,
+          "log_sha256": "8be4ae4da3481f05113172a3e74d85856670061c99f34e2e35cd4b2a1fbc0ca2"
+        }
+      ],
+      "tools": {
+        "verilator": "verilator_bin.exe",
+        "make": "mingw32-make.exe"
+      },
+      "scope": "standalone component, no external-memory controller",
+      "passed": true,
+      "source_result_sha256": "49aa1dd0c41523b0decf597127c1b41a14f15138318990a16ce7785d40bf8653"
+    },
+    "negative-map": {
+      "source_sha256": {
+        "rtl/pc1512_ems_lotech.sv": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+        "sim/ems_lotech_test.cpp": "b820d82aa1bb9ce487a5fa4dcbfa45d5f5b2a4ccb3f60a7dbf7360a02a30ce56",
+        "tools/run_ems_lotech.py": "c0430aff786bbcfa9025dbf1fa95a5f048869cf54cd874312a9292098182c56c",
+        "tools/runtime.py": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9"
+      },
+      "negative": "live-map",
+      "compiled_RTL_sha256": "1dfbb77d3c7fa9c13b84f81e5c83f92653604f16e75e71fed6acb3ce8edb581d",
+      "steps": [
+        {
+          "name": "verilate",
+          "exit_code": 0,
+          "log_sha256": "9d8f05ef86ea835cc672503bdd2f5011e43b5a420f6b1adc2bbdc9055486c1c4"
+        },
+        {
+          "name": "compile",
+          "exit_code": 0,
+          "log_sha256": "63ce965f29a6e9ce587ab312ce515882515ce366e8d050b142a360487da42e9a"
+        },
+        {
+          "name": "run",
+          "exit_code": 2,
+          "log_sha256": "8be4ae4da3481f05113172a3e74d85856670061c99f34e2e35cd4b2a1fbc0ca2"
+        }
+      ],
+      "tools": {
+        "verilator": "verilator_bin.exe",
+        "make": "mingw32-make.exe"
+      },
+      "scope": "standalone component, no external-memory controller",
+      "passed": true,
+      "source_result_sha256": "c9986476f23e393347c0dd3f6523bdb4bbb33a7ff235bea81b389f80c1a2c472"
+    },
+    "fit-e22": {
+      "device": "EP4CE22F17C8",
+      "source_sha256": {
+        "rtl/pc1512_ems_lotech.sv": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+        "tools/measure_ems_lotech.py": "7262ed5c079326bc180f84a4d4dbbeefcbdb027735f994b9bae4c208c8494a39",
+        "tools/runtime.py": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9"
+      },
+      "steps": [
+        {
+          "name": "map",
+          "exit_code": 0,
+          "log_sha256": "fc7c994813120cf419b16b5e779fdd857bc01d8ab7c819f67ee83b5dfa00255d"
+        },
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "465a9eefc29b4454b5de8b3a632c9a92ed21044906e61bc94915713aa014f04c"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "68afa4742da72a11215151bbaf637c2e3c196ee2d72395c31c0849c11aabfc94"
+        }
+      ],
+      "virtual_pins": true,
+      "clock_MHz": 48,
+      "scope": "standalone, not complete-machine area",
+      "backing_RAM_included": false,
+      "board_programmed": false,
+      "passed": true,
+      "LE": 104,
+      "internal_timing_passed": true,
+      "source_result_sha256": "933c63eb496911e341ba57aab0f062554ea619c0954956c7f873ed80d663600d"
+    },
+    "fit-e55": {
+      "device": "EP4CE55F23C8",
+      "source_sha256": {
+        "rtl/pc1512_ems_lotech.sv": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+        "tools/measure_ems_lotech.py": "7262ed5c079326bc180f84a4d4dbbeefcbdb027735f994b9bae4c208c8494a39",
+        "tools/runtime.py": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9"
+      },
+      "steps": [
+        {
+          "name": "map",
+          "exit_code": 0,
+          "log_sha256": "d82808395ba13503721aa902b0a1b90af58dc3bdb8bd34dda2605956dbcd360b"
+        },
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "d8b60b520416b366f63152ab2dd7e87c5e5cd13226869363c142706d7d0408da"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "599c354516a13aa20c84f1c1937e5f99351541e52c1f21fadbf42c49080e387a"
+        }
+      ],
+      "virtual_pins": true,
+      "clock_MHz": 48,
+      "scope": "standalone, not complete-machine area",
+      "backing_RAM_included": false,
+      "board_programmed": false,
+      "passed": true,
+      "LE": 103,
+      "internal_timing_passed": true,
+      "source_result_sha256": "5b24ca2463f81feb4c9289d2b1dc5e27f99e2ebf8846685e9e3ab16760e6f7a7"
+    }
+  },
+  "DOS_reexecuted": false,
+  "backing_RAM_included": false,
+  "board_programmed": false,
+  "ARM_firmware_changed": false,
+  "flash_written": false,
+  "source_consumer_changed": false
+}

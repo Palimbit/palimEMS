@@ -1,0 +1,16 @@
+Fitter Status : Successful - Wed Oct 28 08:33:13 2026
+Quartus Prime Version : 21.1.0 Build 842 10/21/2021 SJ Lite Edition
+Revision Name : probe
+Top-level Entity Name : pc1512_ems_lotech
+Family : Cyclone IV E
+Device : EP4CE55F23C8
+Timing Models : Final
+Total logic elements : 103 / 55,856 ( < 1 % )
+    Total combinational functions : 88 / 55,856 ( < 1 % )
+    Dedicated logic registers : 75 / 55,856 ( < 1 % )
+Total registers : 75
+Total pins : 1 / 325 ( < 1 % )
+Total virtual pins : 159
+Total memory bits : 0 / 2,396,160 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 308 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

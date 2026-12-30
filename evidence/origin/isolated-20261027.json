@@ -1,0 +1,77 @@
+{
+  "schema": "pc1512-isolated-ems-qualified-v1",
+  "passed": true,
+  "fit": {
+    "EP4CE22F17C8": {
+      "LE": 104,
+      "registers": 75,
+      "M9K": 0,
+      "DSP9": 0,
+      "PLL": 0,
+      "internal_timing": "CORNER 8_slow_1200mv_85c\nsetup 15.375\nhold 0.454\nCORNER 8_slow_1200mv_0c\nsetup 15.642\nhold 0.403\nCORNER MIN_fast_1200mv_0c\nsetup 18.439\nhold 0.187\n",
+      "virtual_pins": true
+    },
+    "EP4CE55F23C8": {
+      "LE": 103,
+      "registers": 75,
+      "M9K": 0,
+      "DSP9": 0,
+      "PLL": 0,
+      "internal_timing": "CORNER 8_slow_1200mv_85c\nsetup 15.457\nhold 0.450\nCORNER 8_slow_1200mv_0c\nsetup 15.741\nhold 0.399\nCORNER MIN_fast_1200mv_0c\nsetup 18.436\nhold 0.185\n",
+      "virtual_pins": true
+    }
+  },
+  "DOS": {
+    "passed": true,
+    "cycles": 1387397120,
+    "EMS_requests": 6770816,
+    "EMS_reads": 2337280,
+    "EMS_writes": 4433536,
+    "sectors": 259,
+    "DMA_RAM_bytes_checked": 132608,
+    "DOS_version": "3.20",
+    "conventional_KiB": 512,
+    "total_EMS_pages": 128,
+    "free_pages_after_RAMDRIVE": 112,
+    "RAMDRIVE_file_bytes_compared": 196608,
+    "CPU_state_injected": false,
+    "BIOS_patched": false,
+    "production_integrated": false,
+    "EMS_backing": "host byte RAM with waits, not SDRAM"
+  },
+  "unit": {
+    "passed": true,
+    "checks": 34019726,
+    "byte_cases": 4209664,
+    "full_physical_bytes": 2097152,
+    "backend_delays": [
+      0,
+      7,
+      47
+    ]
+  },
+  "negative_controls": {
+    "alias-page": "accepted mapping frozen",
+    "live-map": "accepted mapping frozen"
+  },
+  "private_driver_sha256": "457c9a849f87749a067d4ef23477106de4abd575eb4d5cd0ff8755aeaa80956d",
+  "fixture_warning": "Tested AUTOEXEC uses @ECHO OFF, unsupported by this DOS; COMMAND reports a command error then runs EMSCHK successfully. Future recipe uses ECHO OFF; no full rerun for this cosmetic correction. Executed snapshot and media are retained.",
+  "production_sources_unchanged": true,
+  "VDU_SDRAM_unchanged": true,
+  "ARM_firmware_changed": false,
+  "flash_written": false,
+  "board_programmed": false,
+  "production_integrated": false,
+  "shared_SDRAM_EMS_tested": false,
+  "DMA_to_EMS_tested": false,
+  "complete_core_area_measured": false,
+  "canonical_synchronized": false,
+  "evidence_results_sha256": {
+    "unit-v2": "b6b10eecec5c74f89e97276a61f02d6d90edb06152004508cb1c6c630d7c2d7d",
+    "negative-live-map-v2": "59d2b23fc35ae87fac6b0cb49b9c5c22f31917e09282473da950829372069df5",
+    "negative-alias-page-v3": "7df83c229ffdd7721bec6645d0d161c3f6381f21ae18cd20020c60df1ff1b24a",
+    "qualified-EP4CE22F17C8": "90ac4986c21a19c37b53c896f9cdd4b71a68bebdfcebd862d21a093d9aeed45a",
+    "qualified-EP4CE55F23C8": "932fe4a5856d0fd0d5e49d1337aec2895d917f3a6ba0054f510d73a51a16bd33",
+    "dos": "486d44860ec674e926d75e44013adfec2527c35cd3ee390d3494c226b41d404d"
+  }
+}

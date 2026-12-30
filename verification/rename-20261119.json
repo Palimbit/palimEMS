@@ -1,0 +1,175 @@
+{
+  "schema": "palimbit-identifier-rename-v1",
+  "date": "2026-11-19",
+  "component": "palimEMS",
+  "baseline_revision": "b342d4494e9ffe72261079075bbd9e9fa83f8d92",
+  "reason": "Owner decision: the card is not tied to the PC1512 and must not carry a third-party brand in its module name. Clean cut, no compatibility alias.",
+  "substitutions": [
+    [
+      "pc1512_ems_lotech",
+      "palim_ems"
+    ],
+    [
+      "ems_lotech",
+      "ems_card"
+    ],
+    [
+      "SPDX-License-Identifier: MIT",
+      "SPDX-License-Identifier: GPL-3.0-or-later"
+    ]
+  ],
+  "license_change": {
+    "from": "MIT (placeholder header not chosen by the owner)",
+    "to": "GPL-3.0-or-later",
+    "basis": "Owner statement, 2026-11-19: no license had been decided during private development; everything the owner authors is released as GPL-3.0-or-later. No MIT copy was distributed.",
+    "not_changed": "tools/measure_ems_card.py keeps GPL-2.0-or-later.",
+    "copyright_notice": "Copyright (c) 2026 rtzor (Palimbit), replacing the generic \"PC1512 FPGA contributors\"."
+  },
+  "added": {
+    "tools/rename_record.py": "81d9b400218d42814826544c80a4456002ac60b0d871c94d829472195352e97c",
+    "LICENSES/GPL-3.0-or-later.txt": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  "removed": {},
+  "historical_records_sha256": {
+    "evidence/extraction-20261028/SHA256.json": "1001354df0363e554362de8462eb92711ff389ba5c72d889aad0e85912005b1e",
+    "evidence/extraction-20261028/fit-e22/internal-timing.txt": "0b08fb51e30ab8a8f50ab5592f7bc0e359cf0debc9a87bd1cee011a56ccb94eb",
+    "evidence/extraction-20261028/fit-e22/probe.qsf": "acccc9bbe806acddeb91f394ab261d64448a2a39cf025f1a989ee8132988a35b",
+    "evidence/extraction-20261028/fit-e22/probe.sdc": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+    "evidence/extraction-20261028/fit-e22/reports/probe.fit.summary": "7340a03b675b63e677d0f8f08ddb9b681b357985008997ebe9c88b1147fd177e",
+    "evidence/extraction-20261028/fit-e22/timing.tcl": "970141b520dd69546b68eda5baa3f6dddbe8fadcac887a38648657d691f632b8",
+    "evidence/extraction-20261028/fit-e55/internal-timing.txt": "a60fc62768b95a002a9bfda1f03b3a7d0b89cc27ad4bf92b4b3cd41e351ceee7",
+    "evidence/extraction-20261028/fit-e55/probe.qsf": "82019c4c3404a69c65019b3dec3ab9d66d4ac5fe5d0962c599a08c5aad016aaa",
+    "evidence/extraction-20261028/fit-e55/probe.sdc": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+    "evidence/extraction-20261028/fit-e55/reports/probe.fit.summary": "4bcdac9abbc9936a450d20e03a3598c46574da1326cc0fec9cec606fdd779f2e",
+    "evidence/extraction-20261028/fit-e55/timing.tcl": "970141b520dd69546b68eda5baa3f6dddbe8fadcac887a38648657d691f632b8",
+    "evidence/extraction-20261028/negative-alias/run.log": "8be4ae4da3481f05113172a3e74d85856670061c99f34e2e35cd4b2a1fbc0ca2",
+    "evidence/extraction-20261028/negative-map/run.log": "8be4ae4da3481f05113172a3e74d85856670061c99f34e2e35cd4b2a1fbc0ca2",
+    "evidence/extraction-20261028/summary.json": "1d88f0820a3ed4910f8dd53daee290604f32a6fad5349d63c13188d3ea956628",
+    "evidence/extraction-20261028/unit/run.log": "1a350f217edd5a999aa48755862f3f059a3391c0918679c70a74b04343425363",
+    "evidence/origin/integrated-20261027.json": "aa750069ba370c661b73aabd5f4fe7ab67205904a4ebd79a8b0adebe7e181d87",
+    "evidence/origin/isolated-20261027.json": "96b0fccc3b67e94f65f69f01ae6b00254a72cdd0fbad817da4df0ebfdffc4349",
+    "evidence/review-20261112/summary.json": "94f0d12eb294bcb3b2cb6aeeb7a7cd5c2f2b1d8b7a100d6dffde28e94ae6b5e6",
+    "verification/maintenance-20261112.json": "2b5d6ab90aa241e5b93dddbcdd0a46d23dd08c76540f77c4beb741c78e162ff0",
+    "verification/origin.json": "944fc28f869601ce2c1192f20dbf8bd05be3efc7b6a8d5b0331ee3da73913be7"
+  },
+  "files": {
+    ".gitattributes": {
+      "previous_path": ".gitattributes",
+      "before_sha256": "9eb3f44df29d480c4889cf612576e0bb27359eb67e7dc4238a33ed61bfda529f",
+      "after_sha256": "19f4e6bbe5be808e3b1c7e79ed3a53f7e1f40e3d51264185453d3dd03184472a",
+      "kind": "edited",
+      "reason": "Keeps the GPL-3.0-or-later text byte for byte."
+    },
+    ".gitignore": {
+      "previous_path": ".gitignore",
+      "before_sha256": "cff8fca68dffa35aa924af9dda9d3d2be1f056dbf3eaf2d388496a67d88a5384",
+      "after_sha256": "5b4d49151fc5c5c87c17a8cf864d2f98b36aa803b3c253432ca333ff72b35414",
+      "kind": "edited",
+      "reason": "Ignores the local .dide editor directory."
+    },
+    "LICENSE": {
+      "previous_path": "LICENSE",
+      "before_sha256": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "after_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "kind": "license-text-replaced",
+      "reason": "Replaced by the GPL-3.0-or-later text."
+    },
+    "NOTICE.md": {
+      "previous_path": "NOTICE.md",
+      "before_sha256": "d6cb49d97a47e2b63c8f26b3212de9ccb24f72d001b11f95cad2d0e4c3331aa6",
+      "after_sha256": "ba26769f21ed1990770f1a6424a9c57eb992050f01137f7026e9f4b478ebf82b",
+      "kind": "edited",
+      "reason": "Copyright holder, license history and non-affiliation wording."
+    },
+    "README.md": {
+      "previous_path": "README.md",
+      "before_sha256": "97020867da5eb35bfe1d533ad6027775176bdf4bb40916abf78547186c98d049",
+      "after_sha256": "1aa49816248416a2bb6b2aef47f0ba4d891e1d9f7b5ae337df287be4d0ecd4e0",
+      "kind": "edited",
+      "reason": "Rewritten in plain language with the new names, license and experimental notes."
+    },
+    "component.json": {
+      "previous_path": "component.json",
+      "before_sha256": "ec6dcd738e2c045fff736d8319ad13e1cb0e0498bff4adb39b6eee0c85635455",
+      "after_sha256": "0e088ae0e73414f0b718ee235f0a19de351ec251d8d5533ebfdc084e0a2f760b",
+      "kind": "edited",
+      "reason": "New module name and license."
+    },
+    "docs/dos-test.md": {
+      "previous_path": "docs/dos-test.md",
+      "before_sha256": "cf25e5ace51424f3673b1df0bee8e50798885778de6179ddc0910b438cc0f2ce",
+      "after_sha256": "389f19af9dcc016dd4bcf4bbeda58d4b90576178e3b9da8baa174343e3b2527f",
+      "kind": "edited",
+      "reason": "Drops the placeholder license word."
+    },
+    "docs/interface.md": {
+      "previous_path": "docs/interface.md",
+      "before_sha256": "d2ce9ab1768dd34bf2f544f4101eeb8772d1392d356dae500f137d6fb515d302",
+      "after_sha256": "5224296b15e13caf9ee4248a525cb77abf272032f34d85f0c4bff7dc71b088f6",
+      "kind": "edited",
+      "reason": "New module name."
+    },
+    "rtl/native.f": {
+      "previous_path": "rtl/native.f",
+      "before_sha256": "7620b4ed6eaa2d69a0822ff56b4909115d3eb27dd8dfa781fd714a83133a0fb7",
+      "after_sha256": "30244c64621a2900efa7049633adc18df3264b8ba460d24babe1ebbc6d715468",
+      "kind": "identifier-substitution"
+    },
+    "rtl/palim_ems.sv": {
+      "previous_path": "rtl/pc1512_ems_lotech.sv",
+      "before_sha256": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+      "after_sha256": "6a013af1825f3861ca1a477923107dd922e2266b62a2de6ee5290ae5bebe14c8",
+      "kind": "identifier-substitution"
+    },
+    "sim/ems_card_test.cpp": {
+      "previous_path": "sim/ems_lotech_test.cpp",
+      "before_sha256": "8687e2c8b95b6a2ea855bdbe040b95be027e8575508b5968738e7c727cd3174f",
+      "after_sha256": "ea7a7ebcfe76dc05fbbc20629cba1375800b3d3525468082261410d3dcd35bc8",
+      "kind": "identifier-substitution"
+    },
+    "sim/ems_dos_check.asm": {
+      "previous_path": "sim/ems_dos_check.asm",
+      "before_sha256": "9d1d0a13bc124848423febd585e7093ca7773f266c36887a16e72d33d6bd0f49",
+      "after_sha256": "645e41065b5ea45daa2317391d33e164325bb9b440e1fd19e161ef0abc933ec8",
+      "kind": "identifier-substitution"
+    },
+    "tools/check_package.py": {
+      "previous_path": "tools/check_package.py",
+      "before_sha256": "ae045bf90cb0273ede43dd47cc326c645ddfb3d3ce8df699eef6151e4785fccd",
+      "after_sha256": "16f87b2d535307afacdf53dd1bb8abb9baba8482426200d23bbfe77db284d714",
+      "kind": "edited",
+      "reason": "Follows the rename record; expects GPL-3.0-or-later headers."
+    },
+    "tools/check_release.py": {
+      "previous_path": "tools/check_release.py",
+      "before_sha256": "cb696e91d0af120a8a74a478a7c3cf0e62a62565bd30fffc0f7da2a5c77dafff",
+      "after_sha256": "4ca0d9129c2b53f4cc9c546c6ebce4f5860819ee0c38746a5c4930ebb9de0bdb",
+      "kind": "edited",
+      "reason": "Follows the rename record."
+    },
+    "tools/collect_validation.py": {
+      "previous_path": "tools/collect_validation.py",
+      "before_sha256": "3d942a06e84d99fc1c49897a510e62bea6eba5c3539b4710ae5b73c7fab98b10",
+      "after_sha256": "27015a474a6ae463416b25f451e88ae62dd3a2de83be4a28dd3542e98528c391",
+      "kind": "identifier-substitution"
+    },
+    "tools/measure_ems_card.py": {
+      "previous_path": "tools/measure_ems_lotech.py",
+      "before_sha256": "3320827b128bb932f3ae56cbec326c94cc2006e1c1cd306c44e136b357f610ec",
+      "after_sha256": "b32d87c277fe7e1f810ff9bb23c5423da9ffab32ffd0775cf518fe772d00f427",
+      "kind": "identifier-substitution"
+    },
+    "tools/run_ems_card.py": {
+      "previous_path": "tools/run_ems_lotech.py",
+      "before_sha256": "2765f35ef28f47d19ad1e00d24cf528af94fc211689ad7c28661e8a71cfb37a7",
+      "after_sha256": "a9c9325ca978b0e41e11de93ae5cc407276e6180770a07c5c33da9a7d7789224",
+      "kind": "identifier-substitution"
+    },
+    "tools/runtime.py": {
+      "previous_path": "tools/runtime.py",
+      "before_sha256": "b1cf1096a5583e02daaf3f13fb2d0678a356eb6aff74023cd925121598e059b9",
+      "after_sha256": "5cb9b0bfe8c12ea4db38dadff9f62102d78c794f6a857f7b19af45a62bc3e07c",
+      "kind": "identifier-substitution"
+    }
+  }
+}

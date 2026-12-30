@@ -1,0 +1,41 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE55F23C8
+set_global_assignment -name TOP_LEVEL_ENTITY pc1512_ems_lotech
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY reports
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name SEED 1
+set_global_assignment -name SYSTEMVERILOG_FILE pc1512_ems_lotech.sv
+set_global_assignment -name SDC_FILE probe.sdc
+set_global_assignment -name VERILOG_MACRO "SYNTHESIS=1"
+set_instance_assignment -name VIRTUAL_PIN ON -to "frame_select*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_valid*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_ready*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_write*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_address*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_wdata*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_hit*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_rsp_valid*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_rsp_ready*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_rdata*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_valid*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_ready*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_write*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_address*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_wdata*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_rsp_valid*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_rsp_ready*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "mem_rdata*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_valid*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_ready*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_write*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_address*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_wdata*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_rsp_valid*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_rsp_ready*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "ram_rdata*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "page_probe*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "reset*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "enabled*"
+set_instance_assignment -name VIRTUAL_PIN ON -to "io_select*"
+
+set_global_assignment -name LAST_QUARTUS_VERSION "21.1.0 Lite Edition"

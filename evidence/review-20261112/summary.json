@@ -1,0 +1,37 @@
+{
+  "schema": "palimbit-component-release-review-v1",
+  "date": "2026-11-12",
+  "component": "palimEMS",
+  "baseline_revision": "18f76e56ecfffc8a18055bf7d8e4b4d73e563f09",
+  "branch": "review/release-readiness-20261112",
+  "tests_passed": true,
+  "tests": [
+    {
+      "id": "final-unit/result.json",
+      "passed": true,
+      "result_sha256": "73cd93bb6f881ade4eef7015361547f563e2db172c3037c9472e35a1ae257361"
+    },
+    {
+      "id": "final-alias-page/result.json",
+      "passed": true,
+      "result_sha256": "2d31aafc40e30c4f915a80f3893e1a1f136e3689cfaba068f0160b14d3488964"
+    },
+    {
+      "id": "final-live-map/result.json",
+      "passed": true,
+      "result_sha256": "22062d7258139d15f44e748ff3309f1209831411eb070e1817b35b3f7d47fc7a"
+    }
+  ],
+  "finding": "Production RTL is unchanged. Added 1647 reset/remap/stable-payload checks and corrected resolved build-directory guards. The remap negative now identifies the earlier same-edge contract failure introduced by expanded coverage.",
+  "implementation_fidelity": "Lo-tech r02 functional register ABI; deterministic reset and abstract backing RAM are declared FPGA policies, not ISA electrical or PCB fidelity.",
+  "validation_confidence": "bounded standalone coverage; see exact results",
+  "real_hardware_evidence": "retained manufacturer/development references, no new captures",
+  "coverage": "34021373 properties, 4209664 byte cases, complete 2097152-byte storage sweep, delays 0/7/47; both compiled negatives detected.",
+  "optimization_assessment": "The generic memory FSM serves other hosts and is already pruned when PC1512 uses only page registers. Do not delete useful interfaces for a misleading saving.",
+  "primary_recommendation": "validate further",
+  "new_full_core_fit": false,
+  "consumer_pins_changed": false,
+  "physical_hardware_tested": false,
+  "published": false,
+  "ARM_flash_SD_changed": false
+}

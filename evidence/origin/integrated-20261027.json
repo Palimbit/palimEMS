@@ -1,0 +1,238 @@
+{
+  "schema": "pc1512-integrated-ems-qualified-v1",
+  "date": "2026-10-27",
+  "functional_passed": true,
+  "complete_timing_passed": false,
+  "menu": "PC1512;;F0,ROM,Load BIOS;S0U,IMG,Drive A 320/360K;S1U,IMG,Drive B 720K;S2U,IMG,HD 10/20MB;F3,ROM,HD card ROM;OB,RAM LK4,512 KB,640 KB;OC,Drive B,On,Off;O7,Hard disk,Off,On;O8,AdLib,On,Off;O9,Covox,Off,On;OA,Speaker,On,Off;O1,Write protect,On,Off;O456,BIOS LK1-3,English,German,French,Spanish,Danish,Swedish,Italian,Diagnostic;O23,Font LK6-7,Normal,LK6,LK7,Both;OD,FDD READY LK8,Forced,Disk;OE,EMS 2MB,Off,On;T0,Reset;",
+  "menu_bytes": 417,
+  "default_EMS": false,
+  "EMS_MiB": 2,
+  "conventional_default_KiB": 512,
+  "frame_segment": "D000",
+  "IO_base": "260",
+  "physical_SDRAM_bytes": [
+    "400000",
+    "5FFFFF"
+  ],
+  "shared_controller": true,
+  "tests": {
+    "cpu-map-v2": {
+      "passed": true,
+      "result_sha256": "d8bfedfcd905d209362f6000a91fd7cf6f0add0967bd1b8667c06cadc023cc28",
+      "observation": {
+        "passed": true,
+        "cases": 832,
+        "checks": 31676,
+        "SDRAM_requests": 312,
+        "waits": [
+          0,
+          47
+        ],
+        "word_lanes": true,
+        "mapping_and_enable_changed_while_waiting": true
+      }
+    },
+    "dma-map-v2": {
+      "passed": true,
+      "result_sha256": "4f7b9a65a0a18fac380b33693947aa613844a8bcee9ee3072d93831bac179bc1",
+      "observation": {
+        "passed": true,
+        "cases": 1152,
+        "checks": 72492,
+        "waits": [
+          0,
+          47
+        ],
+        "CPU_map_changes_after_DMA_acceptance": true
+      }
+    },
+    "cpu-negative-v2": {
+      "passed": true,
+      "result_sha256": "fa04c29d1ce84dd960087896ce9a158b926d4557db133b8b74707c0384c9543f"
+    },
+    "dma-negative-v2": {
+      "passed": true,
+      "result_sha256": "a51128dca4f2a12ef1b16069e68d1bcb16a8b4d4d4a6b34169f3dab993bc74b1"
+    },
+    "default-memory": {
+      "passed": true,
+      "result_sha256": "85669052f8865cec76402d38d7424bcfeb4c5d3d1085aae1b0e8cf9763449ce4",
+      "observation": {
+        "passed": true,
+        "cases": 576,
+        "checks": 34920,
+        "RAM_profiles": [
+          512,
+          640
+        ],
+        "option_ROM": true,
+        "latencies": [
+          0,
+          47
+        ]
+      }
+    },
+    "bios-dma": {
+      "passed": true,
+      "result_sha256": "bcca7509ba1879d49142b1c4e722a889782d9b453bd27d9061e6b7bd87dfcff7",
+      "observation": {
+        "passed": true,
+        "cycles": 150684013,
+        "FDC_DMA_bytes": 1536,
+        "EMS_DMA_bytes_compared": 1024,
+        "crossing_nonadjacent_pages": [
+          127,
+          0
+        ],
+        "menu_enable_disable": true,
+        "shared_SDRAM": true,
+        "VDU_errors": 0,
+        "BIOS_patched": false,
+        "CPU_state_injected": false,
+        "warm_fixture": true
+      }
+    },
+    "menu-bios": {
+      "passed": true,
+      "result_sha256": "0c47fdf63d295b5078e7814eabf12ec989a2819b36ddf373f78ed78d35ce7e2d",
+      "observation": {
+        "profiles": [
+          {
+            "RAM_KiB": 512,
+            "B_enabled": false,
+            "language": 0,
+            "cycles": 140785130,
+            "A_sectors": 1,
+            "post_B_toggle_committed": true
+          },
+          {
+            "RAM_KiB": 640,
+            "B_enabled": true,
+            "language": 3,
+            "cycles": 153289862,
+            "A_sectors": 1,
+            "post_B_toggle_committed": true
+          }
+        ],
+        "passed": true,
+        "BIOS_patched": false,
+        "CPU_state_injected": false,
+        "warm_RAM_marker_fixture": true,
+        "physical_ARM_executed": false
+      }
+    },
+    "dos-v2": {
+      "passed": true,
+      "result_sha256": "c917cd57bfff821f8efe3b2a0d13abfdef496f7b5c7120cd873a2cee05ffdf5a",
+      "observation": {
+        "passed": true,
+        "cycles": 1339342848,
+        "EMS_requests": 6770816,
+        "EMS_reads": 2337280,
+        "EMS_writes": 4433536,
+        "sectors": 259,
+        "DMA_RAM_bytes_checked": 132608,
+        "DOS_version": "3.20",
+        "conventional_KiB": 512,
+        "total_EMS_pages": 128,
+        "free_pages_after_RAMDRIVE": 112,
+        "RAMDRIVE_file_bytes_compared": 196608,
+        "CPU_state_injected": false,
+        "BIOS_patched": false,
+        "production_integrated": true,
+        "EMS_backing": "shared SDRAM command model"
+      }
+    },
+    "manager": {
+      "passed": true,
+      "result_sha256": "11e0f34d963be92a52e40a6fa2050b10f635fde763a7bdc29b6c314cfb723543",
+      "run_sha256": "13320fe797a347c09cffa6ac257d22ac04d2b2464873209040379eb90b01d82b",
+      "observation": {
+        "passed": true,
+        "checks": 147527,
+        "sector_lbas": 720,
+        "osd_pixels": 128000,
+        "native_SPI_max_MHz": 24,
+        "physical_ARM_tested": false
+      }
+    }
+  },
+  "fits": {
+    "E22": {
+      "device": "EP4CE22F17C8",
+      "LE": 21509,
+      "free_LE": 811,
+      "baseline_LE": 21719,
+      "whole_fit_delta": -210,
+      "registers": 5464,
+      "RAM_bits": 45962,
+      "M9K": 19,
+      "DSP9": 8,
+      "PLL": 1,
+      "fit_passed": true,
+      "physical_pins": true,
+      "timing_passed": false,
+      "remaining_timing_failure": "existing tx_bit -> SPI_DO setup, slow corners",
+      "normal_use_ready": false,
+      "setup_ns": [
+        -1.358,
+        -0.826,
+        1.001
+      ],
+      "hold_ns": [
+        0.434,
+        0.384,
+        0.159
+      ],
+      "result_sha256": "5ff1b6f26213919e311aafd6e5885d1e1a2624076f342f14e78e17a88e8b8886"
+    },
+    "E55": {
+      "device": "EP4CE55F23C8",
+      "LE": 21999,
+      "free_LE": 33857,
+      "baseline_LE": 21877,
+      "whole_fit_delta": 122,
+      "registers": 5464,
+      "RAM_bits": 45962,
+      "M9K": 19,
+      "DSP9": 8,
+      "PLL": 1,
+      "fit_passed": true,
+      "physical_pins": false,
+      "timing_passed": false,
+      "remaining_timing_failure": "existing tx_bit -> SPI_DO setup, slow corners",
+      "normal_use_ready": false,
+      "setup_ns": [
+        -2.407,
+        -1.942,
+        0.6
+      ],
+      "hold_ns": [
+        0.429,
+        0.38,
+        0.15
+      ],
+      "result_sha256": "bd0cd90098487bc1b64e11e1d06386270703a6c3f0de8cd869704a9ca00709f9"
+    }
+  },
+  "changed_baseline_files": [
+    "rtl/system/pc1512_cpu_bus48.sv",
+    "rtl/system/pc1512_cpu_vdu_core.sv",
+    "rtl/system/pc1512_dma_bus48.sv",
+    "rtl/system/pc1512_sidi_core.sv",
+    "rtl/system/pc1512_mist_spi.sv",
+    "rtl/system/pc1512_sidi_manager.sv",
+    "README.md",
+    "tools/run_cpu_vdu.py",
+    "sim/sidi_cpu_lab.sv",
+    "sim/sidi_manager_lab.sv"
+  ],
+  "VDU_EU_BIU_PHY_unchanged": true,
+  "ARM_firmware_changed": false,
+  "flash_written": false,
+  "hardware_programmed": false,
+  "hardware_EMS_tested": false,
+  "cold_POST_tested": false,
+  "canonical_synchronized": false,
+  "private_inputs_distribution": "local-only/unknown; not packaged"
+}

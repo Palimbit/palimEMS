@@ -1,0 +1,69 @@
+{
+  "schema": "palimems-source-export-v1",
+  "date": "2026-10-28",
+  "source_project": "pc1512-z8086-evaluation",
+  "source_branch": "research/amstrad-pc1512-z8086-evaluation",
+  "source_HEAD": "243bd0595fef8059de13aa4de94993300702a27d",
+  "source_working_tree_dirty": true,
+  "revision_note": "EMS additions were uncommitted at extraction. HEAD alone does not identify them; per-file hashes bind the exported bytes. No source repository history or private assets exported.",
+  "files": [
+    {
+      "source_path": "LICENSE",
+      "destination_path": "LICENSE",
+      "sha256": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "rtl/experimental/pc1512_ems_lotech.sv",
+      "destination_path": "rtl/pc1512_ems_lotech.sv",
+      "sha256": "a490e0e22b54b757cd816fcb97b1b682a3c43d3647e7bf22281beee4dfd6d233",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "sim/ems_lotech_test.cpp",
+      "destination_path": "sim/ems_lotech_test.cpp",
+      "sha256": "b820d82aa1bb9ce487a5fa4dcbfa45d5f5b2a4ccb3f60a7dbf7360a02a30ce56",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "sim/ems_dos_check.asm",
+      "destination_path": "sim/ems_dos_check.asm",
+      "sha256": "9d1d0a13bc124848423febd585e7093ca7773f266c36887a16e72d33d6bd0f49",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "verification/8086/xebec-COPYING",
+      "destination_path": "LICENSES/GPL-2.0-or-later.txt",
+      "sha256": "61b65d8be67f0acb3a370ce0826c073b7c54a5c08b502ed6f7ffec94a300477f",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "evidence/ems-prototype-20261027/summary.json",
+      "destination_path": "evidence/origin/isolated-20261027.json",
+      "sha256": "96b0fccc3b67e94f65f69f01ae6b00254a72cdd0fbad817da4df0ebfdffc4349",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "evidence/ems-integration-20261027/summary.json",
+      "destination_path": "evidence/origin/integrated-20261027.json",
+      "sha256": "aa750069ba370c661b73aabd5f4fe7ab67205904a4ebd79a8b0adebe7e181d87",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_path": "tools/run_ems_lotech.py",
+      "source_sha256": "05522a3a7ae2ee612615426bbd9fefaf69bfb21a37b5667fc75344c29b8baf4d",
+      "destination_path": "tools/run_ems_lotech.py",
+      "license": "MIT",
+      "transformation": "Remove CPU lab imports; configurable tools and portable executable suffix; add runtime hash and tool identity; explicit output guard."
+    },
+    {
+      "source_path": "tools/measure_ems_lotech.py",
+      "source_sha256": "665706cbc779173b8efbdc6abf75850ca2b48a6bbbaafcd79fb62f6acb5a7c9e",
+      "destination_path": "tools/measure_ems_lotech.py",
+      "license": "GPL-2.0-or-later",
+      "transformation": "Replace measurement-lab import with local helpers; configurable Quartus; runtime hash; exit nonzero if internal timing fails. Preserve original GPL2+ flow."
+    }
+  ],
+  "third_party_payloads_included": false,
+  "source_project_modified": false
+}

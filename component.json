@@ -1,0 +1,15 @@
+{
+  "schema": "palimbit-fpga-component-v1",
+  "name": "palimEMS",
+  "rtl": {
+    "native": [
+      "rtl/palim_ems.sv"
+    ],
+    "all": [
+      "rtl/palim_ems.sv"
+    ]
+  },
+  "assets": [],
+  "top": "palim_ems",
+  "license": "GPL-3.0-or-later; the optional fitter tool retains GPL-2.0-or-later"
+}

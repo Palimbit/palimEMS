@@ -1,0 +1,88 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-11-12",
+  "baseline_revision": "18f76e56ecfffc8a18055bf7d8e4b4d73e563f09",
+  "original_intake_records_unchanged": true,
+  "changes": {
+    "component.json": {
+      "before_sha256": null,
+      "after_sha256": "ec6dcd738e2c045fff736d8319ad13e1cb0e0498bff4adb39b6eee0c85635455",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "NOTICE.md": {
+      "before_sha256": "3a4d69bc873151c0cf54d744602931efedfd0ebc516531120364ef8278cf84e7",
+      "after_sha256": "d6cb49d97a47e2b63c8f26b3212de9ccb24f72d001b11f95cad2d0e4c3331aa6",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "README.md": {
+      "before_sha256": "fda78c09c9005c595aa6561d84eff66ee2b327979c43f776ef027a3380feb875",
+      "after_sha256": "97020867da5eb35bfe1d533ad6027775176bdf4bb40916abf78547186c98d049",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/dos-test.md": {
+      "before_sha256": "a917db753cd37b2b91818a6326ae7d57d59f6523a5941e0e992fe32fb5d273c8",
+      "after_sha256": "cf25e5ace51424f3673b1df0bee8e50798885778de6179ddc0910b438cc0f2ce",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/interface.md": {
+      "before_sha256": "6b90dce3ac84aabe01f41c6026f143e1c341cf0904a0468594ff76caac8c6d3b",
+      "after_sha256": "d2ce9ab1768dd34bf2f544f4101eeb8772d1392d356dae500f137d6fb515d302",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/release-review.md": {
+      "before_sha256": null,
+      "after_sha256": "49cd6600977812ca95cc764a1c1202769edf87ab6cb7fe4a5f01ed4602f55651",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "docs/validation.md": {
+      "before_sha256": "c0027ffe028523fd2e384bacd3cd619a47ea0fe52259353cb0818fc62597714b",
+      "after_sha256": "f74356d65569ae7655f4f353dece7cf0113b75a345f1aecd0a71041a80c388b3",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "rtl/native.f": {
+      "before_sha256": null,
+      "after_sha256": "7620b4ed6eaa2d69a0822ff56b4909115d3eb27dd8dfa781fd714a83133a0fb7",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "sim/ems_lotech_test.cpp": {
+      "before_sha256": "b820d82aa1bb9ce487a5fa4dcbfa45d5f5b2a4ccb3f60a7dbf7360a02a30ce56",
+      "after_sha256": "8687e2c8b95b6a2ea855bdbe040b95be027e8575508b5968738e7c727cd3174f",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_package.py": {
+      "before_sha256": "bba60971212943ca7bca440111873ed9f792b6f7b99fa893dd632ff6224f9c5e",
+      "after_sha256": "ae045bf90cb0273ede43dd47cc326c645ddfb3d3ce8df699eef6151e4785fccd",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/check_release.py": {
+      "before_sha256": null,
+      "after_sha256": "cb696e91d0af120a8a74a478a7c3cf0e62a62565bd30fffc0f7da2a5c77dafff",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/collect_validation.py": {
+      "before_sha256": "397ceb5f9b62da0ce3a181d5e0dfb9ef2c7b19023c4bffabf16eb915b2ea2214",
+      "after_sha256": "3d942a06e84d99fc1c49897a510e62bea6eba5c3539b4710ae5b73c7fab98b10",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/measure_ems_lotech.py": {
+      "before_sha256": "7262ed5c079326bc180f84a4d4dbbeefcbdb027735f994b9bae4c208c8494a39",
+      "after_sha256": "3320827b128bb932f3ae56cbec326c94cc2006e1c1cd306c44e136b357f610ec",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "tools/run_ems_lotech.py": {
+      "before_sha256": "c0430aff786bbcfa9025dbf1fa95a5f048869cf54cd874312a9292098182c56c",
+      "after_sha256": "2765f35ef28f47d19ad1e00d24cf528af94fc211689ad7c28661e8a71cfb37a7",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    "evidence/review-20261112/summary.json": {
+      "before_sha256": null,
+      "after_sha256": "94f0d12eb294bcb3b2cb6aeeb7a7cd5c2f2b1d8b7a100d6dffde28e94ae6b5e6",
+      "reason": "Reviewed fix, regression, English contract or reproducibility; see docs/release-review.md"
+    },
+    ".gitattributes": {
+      "before_sha256": "22ec64939c9a8daef33c8fa50da0d05ebdcf5b7c26a1fe98fbf19cb4e9769c49",
+      "after_sha256": "9eb3f44df29d480c4889cf612576e0bb27359eb67e7dc4238a33ed61bfda529f",
+      "reason": "Preserve reviewed JSON/file-list LF bytes with Windows core.autocrlf"
+    }
+  }
+}

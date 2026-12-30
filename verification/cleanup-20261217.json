@@ -1,0 +1,76 @@
+{
+  "schema": "palimbit-additive-maintenance-v1",
+  "date": "2026-12-17",
+  "component": "palimEMS",
+  "baseline_revision": "dd698d738c250d0c34bc19b1df06c6d65654c2e4",
+  "purpose": "Release cleanup: comments and headers, dead code and documentation. No change to ports, parameters or behaviour.",
+  "original_intake_records_unchanged": true,
+  "changes": {
+    "README.md": {
+      "before_sha256": "1aa49816248416a2bb6b2aef47f0ba4d891e1d9f7b5ae337df287be4d0ecd4e0",
+      "after_sha256": "96e53fe8f4cb58ff57b986f3525c9d295a9f139442fdf3fb507b73856f473a7f",
+      "reason": "Lists the PC2086 as a register-only host and points to the later maintenance record."
+    },
+    "docs/interface.md": {
+      "before_sha256": "5224296b15e13caf9ee4248a525cb77abf272032f34d85f0c4bff7dc71b088f6",
+      "after_sha256": "5ea7ae137b5f8cf3ce1549899bcd056e7b4899bcf5f489da2e6085a516aed640",
+      "reason": "Names the hosts that use only the page registers; plainer alias wording."
+    },
+    "docs/release-review.md": {
+      "before_sha256": "49cd6600977812ca95cc764a1c1202769edf87ab6cb7fe4a5f01ed4602f55651",
+      "after_sha256": "f41a813bee96f9e21204ce45ac192672d99723e0f84732e7c8a0a6c1b5b772ea",
+      "reason": "Removes a sentence about audio originals that does not apply to this component."
+    },
+    "docs/validation.md": {
+      "before_sha256": "f74356d65569ae7655f4f353dece7cf0113b75a345f1aecd0a71041a80c388b3",
+      "after_sha256": "98adc0cf9136ac1396910cd2206d9725d19b8d10527ecb808d2839afd54b5b25",
+      "reason": "Section heading names the review date instead of 'current'."
+    },
+    "rtl/palim_ems.sv": {
+      "before_sha256": "6a013af1825f3861ca1a477923107dd922e2266b62a2de6ee5290ae5bebe14c8",
+      "after_sha256": "f6885cbff8c46334e41a6a3f3c0e1d22278d7061f5f6d29d13992e28a8cdf996",
+      "reason": "Header and comments describe the card; lint sink for the undecoded A15:A10. Logic unchanged."
+    },
+    "sim/ems_card_test.cpp": {
+      "before_sha256": "ea7a7ebcfe76dc05fbbc20629cba1375800b3d3525468082261410d3dcd35bc8",
+      "after_sha256": "c77a7bf78ab0d2c73c8e16efcd98fe19ab9d3bd42c08fde7b144b20c8ce33b98",
+      "reason": "Copyright line and comment wording; test logic unchanged."
+    },
+    "sim/ems_dos_check.asm": {
+      "before_sha256": "645e41065b5ea45daa2317391d33e164325bb9b440e1fd19e161ef0abc933ec8",
+      "after_sha256": "cb9d2656da8be57285c428c523a7720a3d580d3ec26a747d0bd087752067ac0b",
+      "reason": "Comments and headers: describe the card, copyright line; no code change."
+    },
+    "tools/check_package.py": {
+      "before_sha256": "16f87b2d535307afacdf53dd1bb8abb9baba8482426200d23bbfe77db284d714",
+      "after_sha256": "2796f5af111519fe5d16a774ce3e2a7fe6aae6e9eec561ad4d87df9a96ba2e13",
+      "reason": "Comments and headers: describe the card, copyright line; no code change."
+    },
+    "tools/check_release.py": {
+      "before_sha256": "4ca0d9129c2b53f4cc9c546c6ebce4f5860819ee0c38746a5c4930ebb9de0bdb",
+      "after_sha256": "53d9cdae3a63f22b4cbec17e032d172dca6eb36c542105161d962e588b85e147",
+      "reason": "Comments and headers: describe the card, copyright line; no code change."
+    },
+    "tools/collect_validation.py": {
+      "before_sha256": "27015a474a6ae463416b25f451e88ae62dd3a2de83be4a28dd3542e98528c391",
+      "after_sha256": "18ad3268182e5e439fec5bc3cc84993cfadbd8e6b26409d34ae1c6d8b98b1892",
+      "reason": "Comments and headers: describe the card, copyright line; no code change."
+    },
+    "tools/rename_record.py": {
+      "before_sha256": "81d9b400218d42814826544c80a4456002ac60b0d871c94d829472195352e97c",
+      "after_sha256": "1e992c3af9ceff81ba6087e8e8e738f43a7b1538225509c42281b58c8f61dee0",
+      "reason": "Copyright line; follows later maintenance manifests after the rename."
+    },
+    "tools/run_ems_card.py": {
+      "before_sha256": "a9c9325ca978b0e41e11de93ae5cc407276e6180770a07c5c33da9a7d7789224",
+      "after_sha256": "670b9a24b81a9781cc45f296da166e6c7519615c9d1f6a27d760a068922ab6fa",
+      "reason": "Comments and headers: describe the card, copyright line; no code change."
+    },
+    "tools/runtime.py": {
+      "before_sha256": "5cb9b0bfe8c12ea4db38dadff9f62102d78c794f6a857f7b19af45a62bc3e07c",
+      "after_sha256": "57379cfb03375c4271d83aa6ae75fb1e64b9e0e9ebc3a2a94d70f0d6b2a8eefa",
+      "reason": "Comments and headers: describe the card, copyright line; no code change."
+    }
+  },
+  "removed": {}
+}

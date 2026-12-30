@@ -1,0 +1,9 @@
+CORNER 8_slow_1200mv_85c
+setup 15.457
+hold 0.450
+CORNER 8_slow_1200mv_0c
+setup 15.741
+hold 0.399
+CORNER MIN_fast_1200mv_0c
+setup 18.436
+hold 0.185
